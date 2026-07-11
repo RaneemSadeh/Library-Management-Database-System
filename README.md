@@ -4,7 +4,7 @@ This repository contains the full documentation and implementation of a relation
 
 ---
 
-## 📚 System Overview
+##  System Overview
 
 The project manages:
 
@@ -23,7 +23,7 @@ It includes:
 
 ---
 
-## 🗂️ 1. Physical Database Schema
+##  1. Physical Database Schema
 
 A normalized schema was built using MySQL, designed for data integrity and minimal redundancy.
 
