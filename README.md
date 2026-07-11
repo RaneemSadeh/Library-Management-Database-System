@@ -4,7 +4,7 @@ This repository contains the full documentation and implementation of a relation
 
 ---
 
-## 📚 System Overview
+##  System Overview
 
 The project manages:
 
